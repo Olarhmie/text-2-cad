@@ -9,3 +9,4 @@ static/images/*.gif
 keys.json
 
 .DS_Store
+.venv/
