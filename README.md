@@ -1,4 +1,8 @@
-# text-2-cad
+# Text-to-CAD
+This is the geometry stage of an agentic AI system for computational fluid dynamics, developed during a Research Experiences for Undergraduates (REU) internship at the Translational AI Center (TrAC), Iowa State University (2025).
+
+📄 [See the poster](https://github.com/Olarhmie/Agentic-AI-cfd-poster)
+
 Early attempt to create an engine able to generate steerable CAD from text input. Most of the solutions to this problem use Gaussian Splatting and large image generative models. This project aims to create a more lightweight and steerable solution. LLMs proved to be very effective in writing high-resource languages, such as Python. For CAD, one of the most used scripting languages is OpenSCAD. What if we ask LLMs to generate OpenSCAD code? This is the main idea behind this project.
 After the generation, this solution would also allow the user to tweak parameters and re-generate the CAD model. This would allow the user to steer the generation process and obtain the desired CAD model. With Gaussian Splatting, this is not possible, as the generation process is not steerable.
 
